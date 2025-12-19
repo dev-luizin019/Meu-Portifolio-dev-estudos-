@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KAMBAN</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/style.css" />
+    <script src="./src/app.js" defer type="module"></script>
+  </head>
+  <body>
+    <main>
+      <form action="" class="form">
+        <div class="div-form">
+          <h1>Nova Tareda</h1>
+          <input type="hidden" name="id" id="id" />
+          <label for="title" id="inputTitleLable">Título</label>
+          <input type="text" name="title" id="title" class="input"/>
+          <label for="task">Tareda</label>
+          <textarea
+            name="task"
+            class="input"
+            id="task"
+            placeholder="DESCREVA A TAREFA A SER FIETA..."
+            rows="5"
+            maxlength="1024"
+          ></textarea>
+          <label for="">Status</label>
+          <div class="div-form-status">
+            <span class="status-time">
+              <span>
+                <label for="status-01">A fazer</label>
+                <input type="radio" name="to-do" id="status" value="to-do"
+              /></span>
+              <span>
+                <label for="status-01">Fazendo</label>
+                <input type="radio" name="doing" id="status" value="doing"
+              /></span>
+            </span>
+            <span class="status-time">
+              <span>
+                <label for="status-01">Finalizado</label>
+                <input type="radio" name="done" id="status" value="done" />
+              </span>
+              <span>
+                <label for="status-01">Atrasado</label>
+                <input type="radio" name="late" id="status" value="late" />
+              </span>
+            </span>
+          </div>
+          <label for="startDate">Data de Início</label>
+          <input type="date" name="" id="startDate" class="input" />
+          <label for="endDate">Data de Fim</label>
+          <input type="date" name="" id="endDate" class="input"/>
+          <button id="submit" class="submit-btn">Enviar</button>
+        </div>
+      </form>
+      <div class="div-kamban">
+        <h1 class="kamban-title">Kamban</h1>
+        <div class="kamban-content" id="kamban-content">
+          <div>
+            <h3>A fazer</h3>
+            <div class="kamban-to-do kamban-coluns" id="kamban-to-do"></div>
+          </div>
+          <div>
+            <h3>Fazendo</h3>
+            <div class="kamban-doing kamban-coluns" id="kamban-doing"></div>
+          </div>
+          <div>
+            <h3>Finzalizado</h3>
+            <div class="kamban-done kamban-coluns" id="kamban-done"></div>
+          </div>
+          <div>
+            <h3>Atrasado</h3>
+            <div class="kamban-late kamban-coluns" id="kamban-late"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

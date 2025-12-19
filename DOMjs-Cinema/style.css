@@ -1,0 +1,38 @@
+.img {
+  padding: 2vh;
+}
+.body {
+  background-color: #daa520;
+}
+.h1 {
+  color: #dc143c;
+  text-align: center;
+  padding: 2vh;
+}
+h5 {
+  font-style: italic;
+}
+pre {
+  font-style: italic;
+  font-size: 1.1em;
+}
+figure {
+  display: inline-block;
+  font-size: 0.9em;
+  margin: 5px;
+  padding: 3px;
+}
+img.poltrona {
+  width: 36;
+  height: 24px;
+}
+.entreLetras {
+  letter-spacing: 0.5em;
+}
+.exclui {
+  color: red;
+  cursor: pointer;
+}
+.corFundo {
+  background-color: lightskyblue;
+}

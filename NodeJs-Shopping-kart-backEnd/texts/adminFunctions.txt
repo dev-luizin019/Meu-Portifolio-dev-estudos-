@@ -1,0 +1,110 @@
+1️⃣ Home — Visão geral
+
+📊 Métricas de destaque:
+
+Total de vendas do dia / mês
+
+Quantidade de pedidos
+
+Produtos mais vendidos
+
+Usuários online
+
+Gráfico de vendas por período
+
+Conversão de carrinhos abandonados
+2️⃣ Gestão de Produtos
+
+CRUD completo:
+
+Cadastrar produtos
+
+Editar atributos (preço, descrição, imagens)
+
+Gerenciar estoque
+
+Ativar/desativar produto
+
+Categorias/Subcategorias
+
+Promoções e cupons de desconto
+
+➡ Permissões específicas podem ser necessárias (ex.: só gerente altera preço)
+
+3️⃣ Gestão de Pedidos
+
+Tudo sobre pedidos feitos:
+
+Status do pedido (Pago, Enviado, Entregue…)
+
+Atualizar rastreamento
+
+Emitir nota fiscal (opcional)
+
+Reembolsos e cancelamentos
+
+Histórico completo de cada compra
+
+4️⃣ Gestão de Usuários
+
+Lista de usuários
+
+Banir/Reativar contas
+
+Ver histórico de compras
+
+Alterar roles (admin, vendedor, etc.)
+
+➡ Sem deletar permanentemente (como já conversamos 😉)
+
+5️⃣ Gestão de Estoque
+
+Alertas de produtos baixos
+
+Movimentação de estoque
+
+Relatórios de inventário
+
+6️⃣ Relatórios completos 📈
+
+Top produtos vendidos
+
+Lucro detalhado
+
+Ticket médio por usuário
+
+Análise por período
+
+Exportação (CSV/PDF)
+
+7️⃣ Carrinhos abandonados
+
+Ver carrinhos não finalizados
+
+Enviar notificação/recuperação
+
+8️⃣ Configurações do Sistema
+
+Métodos de pagamento
+
+Opções de frete
+
+Configurações do site
+
+Permissões e funções
+
+9️⃣ Suporte e SAC
+
+Ver mensagens de contato
+
+Respostas a usuários
+
+Histórico de atendimentos
+
+
+Módulo para marketplace (vários vendedores)
+✔ Gestão de reviews e avaliações
+✔ Configurar campanhas (ex.: Black Friday)
+✔ Logs de auditoria: “quem mexeu no quê” 🕵️
+✔ A/B Testing para otimizar vendas
+✔ Chat em tempo real com clientes

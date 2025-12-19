@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculara DOM</title>
+    <script src="./script.js" defer></script>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <div class="content" id="content" data-theme="dark">
+      <header class="header">
+       <span> <h2>Calculadora (DOM.js)</h2></span>
+       <span>
+        <button class="header-btn" id="temeBtn">Claro ↺</button></span>
+      </header>
+      <main>
+        <input type="text" name="" id="calc" class="result-input result">
+        <div class="btns">
+          <button class="clear-btn btn-style" id="clear">C</button>
+          <button class="btn-value btn-style" data-value="(">(</button>
+          <button class="btn-value btn-style" data-value=")">)</button>
+          <button class="btn-value btn-style" data-value="/">/</button>
+          <button class="btn-value btn-style" data-value="7">7</button>
+          <button class="btn-value btn-style" data-value="8">8</button>
+          <button class="btn-value btn-style" data-value="9">9</button>
+          <button class="btn-value btn-style" data-value="*">*</button>
+          <button class="btn-value btn-style" data-value="4">4</button>
+          <button class="btn-value btn-style" data-value="5">5</button>
+          <button class="btn-value btn-style" data-value="6">6</button>
+          <button class="btn-value btn-style" data-value=" - ">-</button>
+          <button class="btn-value btn-style" data-value="1">1</button>
+          <button class="btn-value btn-style" data-value="2">2</button>
+          <button class="btn-value btn-style" data-value="3">3</button>
+          <button class="btn-value btn-style" data-value=" + ">+</button>
+          <button class="btn-value btn-style" data-value="0">0</button>
+          <button class="btn-value btn-style" data-value=".">.</button>
+          <button class="btn-value btn-style" data-value="%">mod</button>
+          <button id="equal" class="btn-style clear-btn">=</button>
+        </div>
+      </main>
+      <footer class="footer">
+        <button class="header-btn footer-btn" id="copy-btn">Copy</button>
+        <input type="text" id="result" disabled  class="equal-input result"/>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "finances": [
+    {
+      "name": "Depósito",
+      "description": "Pagamento do cliente X",
+      "value": 14000,
+      "data": "30/08/2025",
+      "id": "1"
+    },
+    {
+      "name": "Fornecedor 01",
+      "description": "palete de madeira de eucalipito (2,50mX12cmX2cm)",
+      "value": -120,
+      "data": "13/07/2025",
+      "id": "2"
+    },
+    {
+      "name": "conta",
+      "description": "banheiro reforma",
+      "value": -200,
+      "data": "13/07/2025",
+      "id": "c817"
+    }
+  ]
+}

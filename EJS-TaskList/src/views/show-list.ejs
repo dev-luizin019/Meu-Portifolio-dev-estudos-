@@ -1,0 +1,32 @@
+  <%- include('partials/header')%>
+  <main><div class="all-list">
+ <div class="title">
+      <h1 class="title">Listas de Tarefas</h1>
+    </div>
+  <div> 
+    <table class="table">
+      <tr>
+        <th><%= list.name %></th>
+      </tr>
+      <% list.tasks.forEach(item => { %>
+      <tr>
+       <td id="check"><a href="/taskCheck/<%= item.id%>/<%= list.id %>"><%=item.name %></a></td> 
+       <td id="status" ><%=item.status %></td> 
+       <td></td> 
+       <td><a href="/taskDelete/<%= item.id%>/<%= list.id %>" id="btndelete"><button  class="btn btn-delete">Deletar</button></a></td>
+      </tr>
+      <% }); %>
+    </table></div>
+  <div>
+    <form action="/addTask" method="POST">
+        <label for="name">Nome da Tarefa</label>
+        <input type="hidden" name="listId" id="" value="<%= list.id %>">
+        <input type="text" name="name" id="name">
+        <input type="submit" name="" id="" value="Adicionar Tarefa" class="btn btn-add">
+    </form>
+ </div>
+  </div>
+     </main>  
+    <script src="/scripts/deleteList.js"></script>
+  </body>
+</html>

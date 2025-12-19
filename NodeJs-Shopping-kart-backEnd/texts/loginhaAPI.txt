@@ -1,0 +1,45 @@
+
+
+
+CRUD user
+CRUD products
+CRUD cart
+
+
+Sistema de logs
+
+
+Tecnologias
+-nodeJs
+-express
+-TypeScript
+-prisma
+-JWT
+-Bcrypt
+-zod
+
+
+===============================
+Sistema de Admin
+sistema de busca por produtos (search)
+upload de imagens
+
+sisteminha de "comprar"
+sisteminha de troca de senha com email
+
+
+com ejs 
+criar todo o front-end
+    resposivo em 3 tipos de telas
+barra de pesquisa
+
+
+Rate limit → evita ataques
+
+CORS bem configurado
+
+Helmet → segurança HTTP
+
+Compression → gzip
+
+Login com google/facebook/etc

@@ -1,0 +1,37 @@
+.form{
+    margin-top: 2vh;
+}
+.img{
+    width: 500px;
+    padding: 20px;
+}
+.body{
+    background-color: 	#81F7F3;
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.form{
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+}
+.divTabela{
+    margin: 20px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+}
+.row{
+    margin-left: 0;
+    margin-right: 0;
+}
+.erroMensagem{
+    color:red
+}
+.select{
+    color:gray ;
+    font-weight: bold
+}
+#excluirtabela{
+    margin-bottom: 10px;
+}

@@ -1,0 +1,116 @@
+{
+  "post-it": [
+    {
+      "id": "1",
+      "title": "Estudar inglês",
+      "task": "Revisar máteria:\n-Verbo TO BE\n-Comprimentos e saudações\n-Fazer simulados",
+      "status": "to-do",
+      "startDate": "31-08-2025",
+      "endDate": "19-09-2025"
+    },
+    {
+      "id": "2",
+      "title": "Fazer um bolo de milho cremoso",
+      "task": "Ingredientes:\n-Milho em lata\n-Fubá\n-Açucar\n-Óleo\n-Ovos",
+      "status": "doing",
+      "startDate": "27-08-2025",
+      "endDate": "28-08-2025"
+    },
+    {
+      "id": "3",
+      "title": "Limpar a Casa",
+      "task": "Limpar:\n-Quarto\n-Banheiro\n-Cozinha\n-Lavanderia",
+      "status": "done",
+      "startDate": "30-08-2025",
+      "endDate": "02-09-2025"
+    },
+    {
+      "id": "4",
+      "title": "Pagar Fatura",
+      "task": "Fatura do cartão NuBank e do cartão Inter",
+      "status": "late",
+      "startDate": "30-08-2025",
+      "endDate": "25-08-2025"
+    },
+    {
+      "id": "7",
+      "title": "Estudar Matemática",
+      "task": "Revisar máteria:\n-Raiz\n-Expreções\n-Geometria Analítica",
+      "status": "late",
+      "startDate": "07-08-2025",
+      "endDate": "23-08-2025"
+    },
+    {
+      "id": "3bf0",
+      "title": "Lavar Louça",
+      "task": "Lavar prato \nLavar pnela ",
+      "status": "doing",
+      "startDate": "2025-08-31",
+      "endDate": "2025-09-02"
+    },
+    {
+      "id": "3b1c",
+      "title": "Fazer comida",
+      "task": "Fazer Arros \nFazer macarrão",
+      "status": "to-do",
+      "startDate": "2025-08-31",
+      "endDate": "2025-09-03"
+    },
+    {
+      "id": "ef4a",
+      "title": "Lavar Moto",
+      "task": "deixar ela limpinha",
+      "status": "to-do",
+      "startDate": "2025-08-31",
+      "endDate": "2025-09-06"
+    },
+    {
+      "id": "0982",
+      "title": "Nada",
+      "task": "sdsd",
+      "status": "done",
+      "startDate": "2025-08-13",
+      "endDate": "2025-09-05"
+    },
+    {
+      "id": "982f",
+      "title": "Fazer comida",
+      "task": "Fazer Arros \nFazer macarrão",
+      "status": "to-do",
+      "startDate": "2025-08-31",
+      "endDate": "2025-09-03"
+    },
+    {
+      "id": "43db",
+      "title": "Fazer a home",
+      "task": "Fazer o front-end",
+      "status": "to-do",
+      "startDate": "2025-09-01",
+      "endDate": "2025-09-20"
+    },
+    {
+      "id": "8819",
+      "title": "Lavar Roupa",
+      "task": "Lavar as brancas separadas ",
+      "status": "late",
+      "startDate": "2025-08-30",
+      "endDate": "2025-08-31"
+    },
+    {
+      "title": "Lavar o carro",
+      "task": "Lavar as rodas com sabão",
+      "status": "late",
+      "startDate": "2025-08-30",
+      "endDate": "2025-08-31",
+      "id": "7aa5"
+    },
+    {
+      "id": "16ca",
+      "title": "teste",
+      "task": "teste \\n quebra de linha",
+      "status": "to-do",
+      "startDate": "",
+      "endDate": ""
+    }
+  ]
+}

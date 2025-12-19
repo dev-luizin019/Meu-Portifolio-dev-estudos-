@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-light-subtle">
+      <div class="container">
+        <a class="navbar-brand fw-medium" href="#">Y</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">
+                <i class="bi bi-house"></i> Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"
+                ><i class="bi bi-compass"></i> Explorar</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="bi bi-chat-dots"></i> Mensagens
+                <span class="badge bg-danger">+3</span></a
+              >
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-1"
+              type="search"
+              placeholder="Pesquisar"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-info" type="submit">
+              <i class="bi bi-search"></i>
+            </button>
+          </form>
+          <ul class="navbar-nav ms-3">
+            <li class="nav-item dropdown">
+              <a
+                class="btn btn-info dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Opções
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#"
+                    ><i class="bi bi-person-circle"></i> Minha conta</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"
+                    ><i class="bi bi-gear"></i> Configurações</a
+                  >
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#"
+                    ><i class="bi bi-question-circle"></i> Ajuda e suporte</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"
+                    ><i class="bi bi-moon-stars"></i> Mudar tema</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#"
+                    ><i class="bi bi-door-open"></i> Logout</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section class="container pt-4">
+      <div class="row">
+        <div class="col-md-3 d-none d-md-block pt-3 pb-3">
+          <div class="card bg-light-subtle shadow rounded-4">
+            <div class="card-body">
+              <h5 class="card-title">Navegação</h5>
+              <div class="ps-3 text-info">
+                <div>
+                  <a><i class="bi bi-person"></i> Perfil</a>
+                </div>
+                <div>
+                  <a><i class="bi bi-people"></i> Grupos</a>
+                </div>
+                <div>
+                  <a><i class="bi bi-person-plus"></i> Amigos</a>
+                </div>
+                <div>
+                  <a><i class="bi bi-calendar-event"></i> Eventos</a>
+                </div>
+                <div>
+                  <a><i class="bi bi-bookmark"></i> Salvos</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col col-lg-6 pt-3">
+          <div
+            class="bg-light-subtle p-3 shadow rounded-4 d-flex flex-row gap-1 align-items-center"
+          >
+            <img class="profile-img" src="https://picsum.photos/200" alt="" />
+            <form action="" class="form w-100">
+              <input
+                type="text"
+                name=""
+                id="activeModal"
+                placeholder="Em que você está pensando?"
+                class="bg-dark form-control"
+              />
+            </form>
+            <div
+              class="modal fade"
+              id="createPostModel"
+              tabindex="-1"
+              aria-labelledby="exampleModalLabel"
+              aria-hidden="true"
+            >
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">
+                     Nova postagem
+                    </h1>
+                    <button
+                      type="button"
+                      class="btn-close d-none"
+                      data-bs-dismiss="modal"
+                      aria-label="Close"
+                    ></button>
+                  </div>
+                  <div class="modal-body">
+                    <form>
+                      <div class="mb-3">
+                        <label for="message-text" class="col-form-label"
+                          >Seu post:</label
+                        >
+                        <div class="d-flex flex-row">
+                        <textarea 
+                          class="form-control"
+                          placeholder="Digite algo..."
+                          id="post-text"
+                        ></textarea>
+                        <button class="btn btn-outline-info"><i class="bi bi-image"></i> </button>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                  <div class="modal-footer">
+                    <button
+                      type="button"
+                      class="btn btn-secondary"
+                      data-bs-dismiss="modal"
+                    >
+                      Cancelar
+                    </button>
+                    <button type="button" class="btn btn-primary">
+                     Publicar!
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <hr />
+          <div class="time-line d-flex flex-column gap-3">
+            <div class="post">
+              <div class="bg-light-subtle p-3 shadow rounded-4">
+                <div class="d-flex flex-row gap-1 post-head">
+                  <img
+                    class="profile-img"
+                    src="https://picsum.photos/200"
+                    alt=""
+                  />
+                  <div class="d-flex flex-column">
+                    <a class="fw-medium text-light-emphasis">Winderson Nunes</a>
+                    <span class="text-body-tertiary">2h atrás</span>
+                  </div>
+                </div>
+                <div class="post-body pt-3">
+                  Na aula de matemática, a professora pergunta: - Joãozinho, se
+                  tenho 6 laranjas em uma mão e 5 laranjas na outra, o que tenho
+                  no total? - Tem umas mãos bem grandes!😂​​🤣​😂​
+                </div>
+                <hr />
+                <div
+                  class="post-footer d-flex flex-row justify-content-between ps-5 pe-5"
+                >
+                  <a class="text-light-emphasis"
+                    ><i class="bi bi-hand-thumbs-up"></i> Curtir</a
+                  >
+                  <a class="text-light-emphasis"
+                    ><i class="bi bi-chat-dots"></i> Comentar</a
+                  >
+                  <a class="text-light-emphasis"
+                    ><i class="bi bi-share-fill"></i> Compartilhar</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="post">
+              <div class="bg-light-subtle p-3 shadow rounded-4">
+                <div class="d-flex flex-row gap-1 post-head">
+                  <img
+                    class="profile-img"
+                    src="https://picsum.photos/200"
+                    alt=""
+                  />
+                  <div class="d-flex flex-column">
+                    <a class="fw-medium text-light-emphasis">McLarem</a>
+                    <span class="text-body-tertiary">53min atrás</span>
+                  </div>
+                </div>
+                <div class="post-body pt-3">
+                  <div class="post-text">
+                    McLaren Senna é um hipercarro focado em pista, homenageando
+                    Ayrton Senna 🚀​🔥​
+                  </div>
+                  <div class="shadow pt-3">
+                    <img
+                      class="card-img"
+                      src="https://s2-autoesporte.glbimg.com/PgeW9_MUbp6bzW5RIWGjsw0vAMQ=/0x0:620x413/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_cf9d035bf26b4646b105bd958f32089d/internal_photos/bs/2020/d/j/hCdH2yQdCkTtTBpUYCxw/2018-02-28-2-1.jpg"
+                      alt=""
+                    />
+                  </div>
+                </div>
+                <hr />
+                <div
+                  class="post-footer d-flex flex-row justify-content-between ps-5 pe-5"
+                >
+                  <a class="text-light-emphasis"
+                    ><i class="bi bi-hand-thumbs-up"></i> Curtir</a
+                  >
+                  <a class="text-light-emphasis"
+                    ><i class="bi bi-chat-dots"></i> Comentar</a
+                  >
+                  <a class="text-light-emphasis"
+                    ><i class="bi bi-share-fill"></i> Compartilhar</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 d-none d-md-block pt-3 pb-3">
+          <div class="card bg-light-subtle shadow rounded-4">
+            <div class="card-body">
+              <h5 class="card-title">Threads</h5>
+              <div class="ps-3 text-info d-flex flex-column">
+                <a>#calor</a>
+                <a>#politica</a>
+                <a>#marketingDigital</a>
+                <a>#F1</a>
+                <a>#direita</a>
+                <a>#bragantino</a>
+                <a>#natal</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

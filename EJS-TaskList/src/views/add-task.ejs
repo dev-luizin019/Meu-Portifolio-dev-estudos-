@@ -1,0 +1,10 @@
+ <%- include('partials/header')%>
+  <main><h2>Adicionar tarefa na lista(<%= list.name  %>)</h2>
+    <form action="/addTask" method="POST">
+        <label for="name">Nome da Tarefa</label>
+        <input type="hidden" name="listId" id="" value="<%= list.id %>">
+        <input type="text" name="name" id="name">
+        <input type="submit" name="" id="">
+    </form></main>  
+</body>
+</html>

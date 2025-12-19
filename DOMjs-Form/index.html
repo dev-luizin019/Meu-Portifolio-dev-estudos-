@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Podrão DOM</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="nav">
+      <span class="nav-title"
+        ><h1><a href="" class="nav-title">Podrão Lanches</a></h1></span
+      >
+      <ul class="nav-ul">
+        <li class=""><a href="" class="nav-btn">Home</a></li>
+        <li class=""><a href="" class="nav-btn">Pedidos</a></li>
+        <li class=""><a href="" class="nav-btn">Estatísticas</a></li>
+        <li class=""><a href="" class="nav-btn">Produtos</a></li>
+      </ul>
+      <span class=""><a href="" class="nav-btn">Estoque</a></span>
+    </div>
+    <form action="" class="form">
+      <div class="pedido">
+        <h2 class="form-title">Monte o pedido &#127828;</h2>
+        <div class="form-div">
+          <section class="box">
+            <h3 for="bread">Tipo de pão &#127838;</h3>
+            <select name="" id="bread">
+              <option value="" selected disabled>Opções</option>
+              <option value="frances">Pão Francês</option>
+              <option value="briochi">Pão de Brioche</option>
+              <option value="baguete">Pão Baguete</option>
+              <option value="forma">Pão de Forma</option>
+            </select>
+          </section>
+          <section class="box">
+            <h3 for="qtdmain">Quantos Hamburguer? &#129385;</h3>
+            <input type="number" max="4" min="1" name="" id="" value="1" />
+          </section>
+          <section class="recheio box">
+            <h3 for="main">Tipo de carne: &#127830;</h3>
+            <div class="checkItens">
+              <label for="bovina">
+                <input
+                  type="radio"
+                  name="main"
+                  id="bovina"
+                  value="CarneDeBoi"
+                />
+                Carne de Boi</label
+              >
+              <label for="porco"
+                ><input
+                  type="radio"
+                  name="main"
+                  id="porco"
+                  value="CarneDePorco"
+                />
+                Carne de Porco</label
+              >
+              <label for="frango"
+                ><input
+                  type="radio"
+                  name="main"
+                  id="frango"
+                  value="CarneDeFrango"
+                />
+                Carne de Frango</label
+              >
+              <label for="vegano"
+                ><input type="radio" name="main" id="vegano" value="Vegano" />
+                Vegano</label
+              >
+            </div>
+          </section>
+          <div class="salad box">
+            <h3 for="salad">Salada: &#129388;</h3>
+            <div class="checkItens">
+              <label for="alface">
+                <input
+                  type="checkbox"
+                  name="salad"
+                  id="alface"
+                  value="alface"
+                />Alface</label
+              >
+              <label for="tomate">
+                <input
+                  type="checkbox"
+                  name="salad"
+                  id="tomate"
+                  value="tomate"
+                />Tomate</label
+              >
+              <label for="rucula">
+                <input
+                  type="checkbox"
+                  name="salad"
+                  id="rucula"
+                  value="rucula"
+                />Rúculala</label
+              >
+              <label for="picles">
+                <input
+                  type="checkbox"
+                  name="salad"
+                  id="picles"
+                  value="picles"
+                />Picles</label
+              >
+              <label for="cebolaRoxa">
+                <input
+                  type="checkbox"
+                  name="salad"
+                  id="cebolaRoxa"
+                  value="cebolaRoxa"
+                />Cebola Roxa</label
+              >
+            </div>
+          </div>
+          <section class="molhos box">
+            <h3 for="">Molhos: &#129387;</h3>
+            <label for="casa">
+              <input type="checkbox" name="" id="casa" />Molho da Casa</label
+            >
+            <label for="alho">
+              <input type="checkbox" name="" id="alho" />Molho de Alho</label
+            >
+            <label for="barbecue">
+              <input type="checkbox" name="" id="barbecue" />Molho
+              Barbecue</label
+            >
+            <label for="mostarda">
+              <input type="checkbox" name="" id="mostarda" />Molho de
+              Mostarda</label
+            >
+          </section>
+          <section class="additional box">
+            <h3 for="additional">Adicionais &#129363;</h3>
+            <label for="bacon">
+              <input type="checkbox" name="" id="bacon" />Bacon</label
+            >
+            <label for="calabresa">
+              <input type="checkbox" name="" id="calabresa" />Calabresa</label
+            >
+            <label for="milho">
+              <input type="checkbox" name="" id="milho" />Milho</label
+            >
+            <label for="queigo">
+              <input
+                type="checkbox"
+                name=""
+                id="queigo"
+              />Queijo/Mussarela</label
+            >
+            <label for="cheddar">
+              <input type="checkbox" name="" id="cheddar" />Cheddar</label
+            >
+            <label for="ovo">
+              <input type="checkbox" name="" id="ovo" />Ovo</label
+            >
+          </section>
+          <section class="premium box">
+            <h3 for="additional">Adiconais Premium &#129384;</h3>
+            <label for="cebolaCaramelizada">
+              <input type="checkbox" name="" id="cebolaCaramelizada" />Cebola
+              Caramelizada</label
+            >
+            <label for="churrasco">
+              <input type="checkbox" name="" id="churrasco" />Carne de Churrasco
+            </label>
+          </section>
+          <section class="obs box">
+            <h3 for="observations">Observaçôes &#127790;</h3>
+            <textarea
+              name=""
+              id="observations"
+              placeholder="Adicione Observaçôes ao pedido"
+              maxlength="150"
+            ></textarea>
+          </section>
+        </div>
+      </div>
+      <div class="data">
+        <h2 class="form-title">Seus dados &#128221;</h2>
+        <div class="dados">
+          <section class="dados-name">
+            <label for="name">Seu nome:</label>
+            <input type="text" name="" id="name" placeholder="Nome" />
+          </section>
+          <section class="dados-address">
+            <label for="address">Seu endereço:</label>
+            <input
+              type="text"
+              name=""
+              id="address"
+              placeholder="ex. Rua Main Street"
+            />
+            <input type="number" name="" id="number" placeholder="Nº" />
+            <input type="text" name="" id="bairro" placeholder="Bairro" />
+          </section>
+        </div>
+      </div>
+      <div class="pay">
+        <h2 class="form-title">Forma de Pagamento &#128184;</h2>
+        <section class="pay-item">
+          <div>
+            <label for="payment">Pagara com:</label>
+            <select name="" id="payment">
+              <option name="pay" value="" selected disabled>Opções</option>
+              <option name="pay" value="pix">PIX</option>
+              <option name="pay" value="credito">Crédito</option>
+              <option name="pay" value="debito">Débito</option>
+              <option name="pay" value="dinheiro">Dinheiro</option>
+            </select>
+          </div>
+          <div>
+            <label for="">Valor do pedido</label>
+            <input type="number" step="0.1" />
+          </div>
+        </section>
+      </div>
+      <input type="submit" name="" id="" value="ENVIAR" class="btn" />
+    </form>
+    <div class="div-requests">
+      <h2>Pedidos</h2>
+      <section id="requests" class="requests">
+        Não há pedidos no momento...
+      </section>
+    </div>
+  </body>
+</html>

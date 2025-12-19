@@ -1,0 +1,104 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+:root {
+  --color-cinza-escuro: rgb(20, 20, 20);
+  --color-cinza-claro: rgb(69, 69, 70);
+  --color-branco: whitesmoke;
+  --color-verde: rgb(12, 186, 12);
+  --color-vermelho: rgb(215, 32, 32);
+  --border-radios: 0.3rem;
+}
+body {
+  background-color: var(--color-cinza-escuro);
+  color: var(--color-branco);
+}
+#form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+}
+#description {
+  max-height: 20rem;
+  padding: 0.5rem;
+}
+#form,
+#table {
+  list-style: none;
+}
+
+#table > li {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.header-title {
+  padding: 1rem;
+}
+.div-transitons {
+  padding: 2rem;
+}
+.title {
+  background-color: var(--color-cinza-claro);
+  padding: 1rem;
+  border-radius: var(--border-radios);
+}
+.deleteBtn,
+.updateBtn {
+    padding:.2rem;
+  width: 4rem;
+  border-radius: 0.2rem;
+  border: solid 1px var(--color-cinza-escuro);
+}
+
+.updateBtn {
+    background-color: var(--color-verde);
+}
+.deleteBtn {
+    background-color: var(--color-vermelho);
+}
+.balance-title {
+  margin-bottom: 1rem;
+}
+.finance-row {
+  border-bottom: solid 1px var(--color-branco);
+  padding: 1rem;
+}
+.div-btns {
+  display: flex;
+  gap: 1.5rem;
+}
+.submit-btn {
+  background-color: var(--color-verde);
+  padding: 1rem;
+  color: var(--color-cinza-escuro);
+  border-radius: var(--border-radios);
+  font-weight: 600;
+  font-size: 1rem;
+  border: solid 1px var(--color-cinza-escuro);
+}
+.inputs {
+  padding: 0.8rem;
+  border: solid 1px var(--color-cinza-escuro);
+  background-color: var(--color-cinza-claro);
+  border-radius: var(--border-radios);
+  color: var(--color-branco);
+}
+.main {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+.negative-balance {
+  color: var(--color-vermelho);
+}
+.positive-balance {
+  color: var(--color-verde);
+}
+.obrigatorio {
+  border: solid 1px var(--color-vermelho);
+}

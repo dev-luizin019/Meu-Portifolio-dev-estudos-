@@ -1,0 +1,39 @@
+.navBar {
+  background-color: silver;
+}
+a {
+  text-decoration: none;
+}
+.margemSup {
+  margin-top: 10px;
+}
+pre {
+  font-style: italic;
+  font-size: 1.1em;
+}
+.entreLetras {
+  letter-spacing: 0.5em;
+}
+.exclui {
+  color: red;
+  cursor: pointer;
+}
+.corFundo {
+  background-color: lightskyblue;
+}
+.imgProg{
+    width: 50vh;
+}
+.margemDica{
+    padding: 2vh;
+}
+.row{
+    margin-left: 0;
+    margin-right: 0;
+}
+.fonteVermelho{
+  color: red;
+}
+.fonteAzul{
+  color: blue;
+}

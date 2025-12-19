@@ -1,0 +1,14 @@
+    <%- include('partials/header')%>
+<main>
+    <div>
+        <div>
+     <h1>Editar tarefa (<%= list.name %>): </h1></div>
+<div><form action="/listEdit" method="POST">
+        <label for="name">Novo Nome: </label>
+        <input type="hidden" name="id" id="" value="<%= list.id %>">
+        <input type="text" name="name" id="" value="<%= list.name %>">
+        <input type="submit" class=" btn btn-add">
+    </form></div></div>
+    </main>   
+</body>
+</html>

@@ -1,0 +1,125 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum status {
+  ONLINE
+  OFFLINE
+  BLOKED
+  BANNED
+  DELETED
+}
+
+enum role {
+  ADMIN
+  USER
+}
+
+model User {
+  id        Int       @id @default(autoincrement())
+  name      String    @default("")
+  age       Int?
+  email     String    @unique
+  password  String
+  status    status    @default(ONLINE)
+  createdAt DateTime @default(now())
+  updatedAt DateTime? @updatedAt
+  addressId Int
+  deletedAt DateTime?
+  role      role
+  cartId    Int?
+  address   Address   @relation(fields: [addressId], references: [id])
+  cart      Cart?     @relation(fields: [cartId], references: [id])
+}
+
+// relação 1:1
+model Address {
+  id        Int       @id @default(autoincrement())
+  street    String    @default("")
+  neighbor  String    @default("")
+  number    String    @default("")
+  createdAt DateTime @default(now())
+  updatedAt DateTime? @updatedAt
+  phone     String?
+  users     User[]
+}
+
+model Product {
+  id            Int           @id @default(autoincrement())
+  title         String        @default("")
+  content       String 
+  price         Decimal       @default("0.00") @db.Decimal(8, 2)
+  stockQuantity Int
+  image     String? 
+  isActive      Boolean?
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime?     @updatedAt
+  deletedAt     DateTime?
+  typeId        Int?
+  type          Type?         @relation(fields: [typeId], references: [id])
+  cartProducts  CartProduct[]
+
+  @@index([title])
+}
+
+// relação 1:N
+model Type {
+  id        Int       @id @default(autoincrement())
+  name      String    @default("")
+  createdAt DateTime? @default(now())
+  updatedAt DateTime? @updatedAt
+  products  Product[]
+
+  @@index([name])
+}
+
+model Cart {
+  id         Int       @id @default(autoincrement())
+  totalValue Decimal?  @db.Decimal(8, 2)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime? @updatedAt
+  userId     Int
+  user       User[]
+
+  cartProducts CartProduct[]
+}
+
+// relação N:N
+model CartProduct {
+  cartId    Int
+  productId Int
+  //nesse price é salvo o valor do produto no momento que foi adicionado ao carrinho
+  price     Decimal   @db.Decimal(8, 2)
+  quantity  Int?      @default(1)
+  createdAt DateTime @default(now())
+  updatedAt DateTime? @updatedAt
+
+  cart    Cart    @relation(fields: [cartId], references: [id])
+  product Product @relation(fields: [productId], references: [id])
+
+  @@id([cartId, productId])
+}
+
+model AuditLog {
+  id        Int      @id @default(autoincrement())
+  action    String //Registra a ação que vai ser executada CREATE, UPDATE, DELETE, LOGIN, LOGOUT 
+  tableName String //name da tabela
+  userId    Int? // id do usuario 
+  createdAt DateTime @default(now()) //data e hora do acontecimento
+  newValue  Json? //novo dado do registro
+  oldvalue  Json? //antigo dado do registro
+  ip        String //ip de quem vai executar a ação
+  endPoit   String? //rota que foi usada
+  userAgent String? //Sistema operacional e navegador de quem executou a ação
+}

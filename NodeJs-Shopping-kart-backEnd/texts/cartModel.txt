@@ -1,0 +1,70 @@
+
+// adiciona produto no carrinho
+  // static async addProcuctCart(
+  //   cartId: number,
+  //   productId: number,
+  //   quantity: number,
+  //   priceProduct: number
+  // ) {
+  //   const addProduct = await prisma.cartProduct.create({
+  //     data: {
+  //       productId,
+  //       cartId,
+  //       quantity,
+  //       price: priceProduct,
+  //     },
+  //   });
+  //   return addProduct;
+  // }
+// adiciona o valor total do carrinho
+// static async updateAddValue(cartId: number, value: number) {
+//   const updateValue = await prisma.cart.update({
+//     where: {
+//       id: cartId,
+//     },
+//     data: {
+//       totalValue: value,
+//     },
+//   });
+//   return updateValue;
+// }
+// edit o valor total do carrinho
+// static async editTotalValue(cartId: number, value: number) {
+//   const editValue = await prisma.cart.update({
+//     where: {
+//       id: cartId,
+//     },
+//     data: {
+//       totalValue: value,
+//     },
+//   });
+//   return editValue;
+// }
+// edita quantidade do produto do carrinho
+  // static async updateQuantiyProduct(
+  //   cartId: number,
+  //   productId: number,
+  //   quantity: number
+  // ) {
+  //   const updateProduct = await prisma.cartProduct.update({
+  //     where: {
+  //       cartId_productId: {
+  //         productId,
+  //         cartId,
+  //       },
+  //     },
+  //     data: {
+  //       quantity,
+  //     },
+  //   });
+  //   return updateProduct;
+  // }
+  
+// interface cartProduct {
+//   productId?: number;
+//   cartId?: number;
+//   quantity?: number;
+//   createdAt?: string;
+//   updatedAt?: string;
+// }
+  // totalValue?: number;

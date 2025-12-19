@@ -1,0 +1,13 @@
+@use "_bootstrap";
+
+.profile-img{
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 999px;
+}
+a{
+    text-decoration: none;
+}
+#activeModal{
+    cursor: pointer;
+}
